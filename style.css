@@ -1,5 +1,5 @@
 body{
-    background-color: rgb(5, 100, 155) ;
+    background-color: rgb(230, 234, 236) ;
     padding-left: 6vw;
 }
 .header {
@@ -20,7 +20,25 @@ body{
 }
 .skill  {
     padding-left: 10vw;
+    text-transform: capitalize;
 }
 .skill ul{
     list-style: lower-greek;
+}
+.projects{
+    display: flex;
+    gap: 10vw;
+    justify-content: center;
+}
+.projects img {
+    width: 40vw;
+    height: 30vh ;
+    border-radius: 15px;
+}
+a {
+    text-decoration: none;
+}
+h3 {
+    text-align: center;
+    text-transform: capitalize;
 }
