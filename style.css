@@ -1,0 +1,15 @@
+body{
+    background-color: rgb(5, 100, 155) ;
+    padding-left: 6vw;
+}
+.header {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-content: center;
+    margin: 0px;
+    padding: 0px;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+}
