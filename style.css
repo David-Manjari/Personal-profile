@@ -1,6 +1,8 @@
 body{
     background-color: rgb(230, 234, 236) ;
     padding-left: 6vw;
+    width: 80vw;
+    flex-wrap: wrap;
 }
 .header {
     display: flex;
@@ -29,6 +31,7 @@ body{
     display: flex;
     gap: 10vw;
     justify-content: center;
+    margin-right: 20vw;
 }
 .projects img {
     width: 40vw;
