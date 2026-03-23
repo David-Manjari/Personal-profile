@@ -6,10 +6,21 @@ body{
     display: flex;
     flex-direction: column;
     gap: 5px;
-    align-content: center;
     margin: 0px;
     padding: 0px;
-    justify-content: center;
-    justify-items: center;
     align-items: center;
+}
+.me {
+    display: flex;
+    flex-direction: column;
+}
+.me h2 {
+    text-align: center;
+    text-transform: capitalize;
+}
+.skill  {
+    padding-left: 10vw;
+}
+.skill ul{
+    list-style: lower-greek;
 }
