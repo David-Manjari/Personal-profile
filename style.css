@@ -1,9 +1,13 @@
-body{
-    background-color: rgb(230, 234, 236) ;
-    padding-left: 6vw;
-    width: 80vw;
-    flex-wrap: wrap;
+@media screen and (max-width: 1280px) and (min-width: 400px){
+
+    body {
+        background-color: rgb(230, 234, 236);
+        padding-left: 6vw;
+        width: 80vw;
+        flex-wrap: wrap;
+    }
 }
+
 .header {
     display: flex;
     flex-direction: column;
@@ -32,6 +36,8 @@ body{
     gap: 10vw;
     justify-content: center;
     margin-right: 20vw;
+    margin-left: 10vw;
+    padding-left: 20vw;
 }
 .projects img {
     width: 40vw;
